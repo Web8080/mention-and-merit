@@ -3,6 +3,9 @@
 ## Problem
 Buyers ask AI answer engines for recommendations. Brands cannot reliably see whether they are mentioned, cited or recommended, why competitors win, which sources influence answers, or whether claims about them are accurate.
 
+## Positioning
+Measurement, diagnosis, fixes that raise probability, and proof of movement. AI visibility cannot be guaranteed: engines change without notice, answers vary by phrasing, location and persona, and citations follow earned authority. The product sells evidence and probability, never a guaranteed mention, citation or recommendation. Every claim of movement must rest on repeated sampling with confidence ranges, not a single screenshot.
+
 ## Users
 - Agency owner and analysts delivering audits and retainers
 - Brand marketing, PR and SEO teams

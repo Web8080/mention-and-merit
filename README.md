@@ -1,8 +1,8 @@
 # Mention & Merit
 
-AI search visibility agency plus product platform. Buyers ask AI now. Make sure it names you.
+AI search visibility agency plus product platform, built on an honest promise: measurement, diagnosis, fixes that raise probability, and proof of movement.
 
-Mention & Merit helps brands see, fix and prove how AI answer engines mention, cite and recommend them. The agency delivers audits and fixes. This product automates prompt tracking, citation intelligence, competitor benchmarking, accuracy checking, alerts, tasks and reporting.
+AI visibility cannot be guaranteed. Answer engines change without notice, the same prompt can return different brands, and citations follow earned authority. Mention & Merit therefore measures where a brand is mentioned, cited and recommended against competitors, diagnoses why competitors win and which sources engines trust, turns gaps into fixes that raise the probability of being named, and proves movement with repeated sampling and confidence ranges instead of cherry-picked screenshots. The agency delivers audits and fixes. This product automates prompt tracking, citation intelligence, competitor benchmarking, accuracy checking, alerts, tasks and reporting.
 
 > Demo data is illustrative and clearly labelled. No customers, outcomes or revenue are claimed in this repository.
 

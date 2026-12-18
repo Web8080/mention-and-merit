@@ -6,6 +6,10 @@ Mention & Merit helps brands see, fix and prove how AI answer engines mention, c
 
 > Demo data is illustrative and clearly labelled. No customers, outcomes or revenue are claimed in this repository.
 
+![Mention & Merit dashboard](docs/assets/dashboard.png)
+
+*The Mention & Merit dashboard home page, captured from the running app with seeded illustrative demo data. Visibility score, mentions, citations and sentiment, with the visibility trend against the closest competitor and scores by answer engine.*
+
 ## What is built
 
 - White, full-width dashboard with mature charts, dated axes, grid, crosshair tooltips, legend and range selector

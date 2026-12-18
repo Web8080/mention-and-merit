@@ -1,0 +1,18 @@
+{
+  "description": "Mention & Merit AI search visibility agency and product platform",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "name": "mention-and-merit",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node --watch src/server.js",
+    "lint": "node scripts/lint.js",
+    "seed": "node scripts/seed.js",
+    "start": "node src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "type": "commonjs",
+  "version": "1.0.0"
+}

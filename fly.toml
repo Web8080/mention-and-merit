@@ -1,0 +1,9 @@
+app = 'mention-and-merit'
+primary_region = 'lhr'
+[build]
+  dockerfile = 'Dockerfile'
+[http_service]
+  internal_port = 3000
+  force_https = true
+[[vm]]
+  size = 'shared-cpu-1x'

@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: mention-and-merit
+    env: node
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: AUTH_SECRET
+        generateValue: true
+      - key: PROVIDER_MODE
+        value: mock

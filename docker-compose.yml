@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports: ['3000:3000']
+    environment:
+      AUTH_SECRET: ${AUTH_SECRET:-change-me}
+      PROVIDER_MODE: ${PROVIDER_MODE:-mock}
+    volumes: ['mm-data:/app/data']
+volumes: {mm-data: {}}

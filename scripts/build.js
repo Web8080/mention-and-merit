@@ -1,0 +1,1 @@
+const fs=require('fs'); for(const f of ['public/index.html','public/app.js','public/styles.css','src/server.js']){if(!fs.existsSync(f))throw new Error('missing '+f)} console.log('build ok: static frontend and Node server ready');
